@@ -1,0 +1,17 @@
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+
+# Database password (keep this private!)
+# Edit DBConnection.java before pushing if using real credentials
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+*.iml
+.idea/
