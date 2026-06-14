@@ -1,0 +1,292 @@
+{
+    "routes": [
+        {
+            "from": "Chennai",
+            "to": "Ariyalur",
+            "fare": 400,
+            "hrs": 6
+        },
+        {
+            "from": "Chennai",
+            "to": "Chengalpattu",
+            "fare": 100,
+            "hrs": 1
+        },
+        {
+            "from": "Chennai",
+            "to": "Coimbatore",
+            "fare": 650,
+            "hrs": 8
+        },
+        {
+            "from": "Chennai",
+            "to": "Cuddalore",
+            "fare": 200,
+            "hrs": 3
+        },
+        {
+            "from": "Chennai",
+            "to": "Erode",
+            "fare": 480,
+            "hrs": 7
+        },
+        {
+            "from": "Chennai",
+            "to": "Kallakurichi",
+            "fare": 260,
+            "hrs": 4
+        },
+        {
+            "from": "Chennai",
+            "to": "Kanchipuram",
+            "fare": 150,
+            "hrs": 2
+        },
+        {
+            "from": "Chennai",
+            "to": "Kanyakumari",
+            "fare": 900,
+            "hrs": 12
+        },
+        {
+            "from": "Chennai",
+            "to": "Krishnagiri",
+            "fare": 280,
+            "hrs": 4
+        },
+        {
+            "from": "Chennai",
+            "to": "Madurai",
+            "fare": 580,
+            "hrs": 8
+        },
+        {
+            "from": "Chennai",
+            "to": "Mayiladuthurai",
+            "fare": 380,
+            "hrs": 6
+        },
+        {
+            "from": "Chennai",
+            "to": "Nagapattinam",
+            "fare": 420,
+            "hrs": 6
+        },
+        {
+            "from": "Chennai",
+            "to": "Salem",
+            "fare": 380,
+            "hrs": 5
+        },
+        {
+            "from": "Chennai",
+            "to": "Thanjavur",
+            "fare": 420,
+            "hrs": 6
+        },
+        {
+            "from": "Chennai",
+            "to": "Tiruchirappalli",
+            "fare": 450,
+            "hrs": 6
+        },
+        {
+            "from": "Chennai",
+            "to": "Tirunelveli",
+            "fare": 620,
+            "hrs": 9
+        },
+        {
+            "from": "Chennai",
+            "to": "Tiruppur",
+            "fare": 500,
+            "hrs": 7
+        },
+        {
+            "from": "Chennai",
+            "to": "Tiruvallur",
+            "fare": 80,
+            "hrs": 1
+        },
+        {
+            "from": "Chennai",
+            "to": "Tiruvannamalai",
+            "fare": 220,
+            "hrs": 3
+        },
+        {
+            "from": "Chennai",
+            "to": "Vellore",
+            "fare": 180,
+            "hrs": 3
+        },
+        {
+            "from": "Chennai",
+            "to": "Viluppuram",
+            "fare": 200,
+            "hrs": 3
+        },
+        {
+            "from": "Coimbatore",
+            "to": "Erode",
+            "fare": 120,
+            "hrs": 2
+        },
+        {
+            "from": "Coimbatore",
+            "to": "Madurai",
+            "fare": 350,
+            "hrs": 5
+        },
+        {
+            "from": "Coimbatore",
+            "to": "Namakkal",
+            "fare": 180,
+            "hrs": 3
+        },
+        {
+            "from": "Coimbatore",
+            "to": "Nilgiris",
+            "fare": 200,
+            "hrs": 3
+        },
+        {
+            "from": "Coimbatore",
+            "to": "Tiruppur",
+            "fare": 100,
+            "hrs": 1
+        },
+        {
+            "from": "Madurai",
+            "to": "Dindigul",
+            "fare": 80,
+            "hrs": 1
+        },
+        {
+            "from": "Madurai",
+            "to": "Manamadurai",
+            "fare": 80,
+            "hrs": 1
+        },
+        {
+            "from": "Madurai",
+            "to": "Ramanathapuram",
+            "fare": 150,
+            "hrs": 2
+        },
+        {
+            "from": "Madurai",
+            "to": "Sivagangai",
+            "fare": 90,
+            "hrs": 1
+        },
+        {
+            "from": "Madurai",
+            "to": "Theni",
+            "fare": 120,
+            "hrs": 2
+        },
+        {
+            "from": "Madurai",
+            "to": "Thoothukudi",
+            "fare": 200,
+            "hrs": 3
+        },
+        {
+            "from": "Madurai",
+            "to": "Virudhunagar",
+            "fare": 100,
+            "hrs": 1
+        },
+        {
+            "from": "Tiruchirappalli",
+            "to": "Karur",
+            "fare": 100,
+            "hrs": 1
+        },
+        {
+            "from": "Tiruchirappalli",
+            "to": "Perambalur",
+            "fare": 100,
+            "hrs": 1
+        },
+        {
+            "from": "Tiruchirappalli",
+            "to": "Pudukkottai",
+            "fare": 120,
+            "hrs": 2
+        },
+        {
+            "from": "Tiruchirappalli",
+            "to": "Tiruvarur",
+            "fare": 140,
+            "hrs": 2
+        },
+        {
+            "from": "Tirunelveli",
+            "to": "Kanyakumari",
+            "fare": 150,
+            "hrs": 2
+        },
+        {
+            "from": "Tirunelveli",
+            "to": "Tenkasi",
+            "fare": 100,
+            "hrs": 1
+        },
+        {
+            "from": "Tirunelveli",
+            "to": "Thoothukudi",
+            "fare": 120,
+            "hrs": 1
+        },
+        {
+            "from": "Salem",
+            "to": "Dharmapuri",
+            "fare": 100,
+            "hrs": 2
+        },
+        {
+            "from": "Salem",
+            "to": "Namakkal",
+            "fare": 80,
+            "hrs": 1
+        },
+        {
+            "from": "Vellore",
+            "to": "Ranipet",
+            "fare": 60,
+            "hrs": 1
+        },
+        {
+            "from": "Vellore",
+            "to": "Tirupattur",
+            "fare": 80,
+            "hrs": 1
+        },
+        {
+            "from": "Thanjavur",
+            "to": "Mayiladuthurai",
+            "fare": 80,
+            "hrs": 1
+        },
+        {
+            "from": "Thanjavur",
+            "to": "Nagapattinam",
+            "fare": 120,
+            "hrs": 2
+        },
+        {
+            "from": "Thanjavur",
+            "to": "Tiruvarur",
+            "fare": 80,
+            "hrs": 1
+        },
+        {
+            "from": "Erode",
+            "to": "Tiruppur",
+            "fare": 80,
+            "hrs": 1
+        }
+    ]
+}

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <servlet>
+        <servlet-name>CityServlet</servlet-name>
+        <servlet-class>servlet.CityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CityServlet</servlet-name>
+        <url-pattern>/api/cities</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>GetBookedSeatsServlet</servlet-name>
+        <servlet-class>servlet.GetBookedSeatsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>GetBookedSeatsServlet</servlet-name>
+        <url-pattern>/GetBookedSeatsUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>servlet.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/RegisterServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>servlet.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/LogoutServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddBusServlet</servlet-name>
+        <servlet-class>servlet.AddBusServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddBusServlet</servlet-name>
+        <url-pattern>/AddBusServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteBusServlet</servlet-name>
+        <servlet-class>servlet.DeleteBusServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteBusServlet</servlet-name>
+        <url-pattern>/DeleteBusServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateBusServlet</servlet-name>
+        <servlet-class>servlet.UpdateBusServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateBusServlet</servlet-name>
+        <url-pattern>/UpdateBusServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>SearchBusServlet</servlet-name>
+        <servlet-class>servlet.SearchBusServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SearchBusServlet</servlet-name>
+        <url-pattern>/SearchBusServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>BookTicketServlet</servlet-name>
+        <servlet-class>servlet.BookTicketServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BookTicketServlet</servlet-name>
+        <url-pattern>/BookTicketServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CancelBookingServlet</servlet-name>
+        <servlet-class>servlet.CancelBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CancelBookingServlet</servlet-name>
+        <url-pattern>/CancelBookingServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AdminLoginServlet</servlet-name>
+        <servlet-class>servlet.AdminLoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdminLoginServlet</servlet-name>
+        <url-pattern>/AdminLoginServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AdminLogoutServlet</servlet-name>
+        <servlet-class>servlet.AdminLogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdminLogoutServlet</servlet-name>
+        <url-pattern>/AdminLogoutServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddCityServlet</servlet-name>
+        <servlet-class>servlet.AddCityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddCityServlet</servlet-name>
+        <url-pattern>/AddCityServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteCityServlet</servlet-name>
+        <servlet-class>servlet.DeleteCityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteCityServlet</servlet-name>
+        <url-pattern>/DeleteCityServletUrl</url-pattern>
+    </servlet-mapping>
+
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+    <welcome-file-list>
+        <welcome-file>searchbus.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
